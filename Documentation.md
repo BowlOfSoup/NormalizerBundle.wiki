@@ -1,2 +1,1 @@
-Welcome to the NormalizerBundle documentation.
-This page will be updated soon.
+For now, you can find the documentation in the README.md in the root of the project.
