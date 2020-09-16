@@ -19,4 +19,4 @@ You can specify your locale, if you did not set that globally in Symfony.
      */
     private $propertyToBeNormalized
 
-This will search for the translation in  `Resources/translations/some_domain.nl.xliff`.
+This will search for the translation in  `Resources/translations/some_domain.nl.xliff`, notice the `nl` in the file name (Dutch language).
