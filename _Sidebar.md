@@ -1,4 +1,4 @@
-Documentation index:
+**Documentation index:**
 
 1. [What is serialization and normalization?](https://github.com/BowlOfSoup/NormalizerBundle/wiki/What-is-serialization-and-normalization%3F)
 2. [Serializing](https://github.com/BowlOfSoup/NormalizerBundle/wiki/Serializing)
