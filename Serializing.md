@@ -1,4 +1,6 @@
-Serializing will transform an object, class or array of data into another format, for example: JSON or XML. You can serialize an associative array with plain data, an array of class, or a single class. If you want to normalize an object/class it will normalize those object/classes first, the "Normalize" annotations are used. See Normalizing for details on that. 
+Serializing will transform an object, class or array of data into another format, for example: JSON or XML. You can serialize an associative array with plain data, an array of class, or a single class. 
+
+If you want to normalize an object/class it will normalize those object/classes first, the "Normalize" annotations are used. See Normalizing for details on that. 
 
 ### Encoding
 For serialization two encodings are supported: **JSON** and **XML**.
