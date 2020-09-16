@@ -1,1 +1,1 @@
-Welcome to the NormalizerBundle wiki!
+Welcome to the BowlOfSoup/NormalizerBundle wiki.
