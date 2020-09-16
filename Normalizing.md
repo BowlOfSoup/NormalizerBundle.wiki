@@ -24,4 +24,4 @@ Use the following **annotation** to **include** the class property in the normal
     private $propertyToBeNormalized
 
 ### Annotation options
-See Normalize annotations for custom options.
+See [Normalize annotations](https://github.com/BowlOfSoup/NormalizerBundle/wiki/Normalize-annotations) for custom options.
