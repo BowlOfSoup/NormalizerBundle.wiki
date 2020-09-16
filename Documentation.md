@@ -1,1 +1,0 @@
-For now, you can find the documentation in the README.md in the root of the project.
