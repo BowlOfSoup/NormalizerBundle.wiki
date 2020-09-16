@@ -20,3 +20,6 @@ Calling the serializer with a group is optional, but certainly recommended.
     $result = $this->serializer->serialize($someEntity, EncoderFactory::TYPE_JSON, some-optional-group');
 
 The result will be a string of data.
+
+### Annotation options
+See [Serialize annotations](https://github.com/BowlOfSoup/NormalizerBundle/wiki/Serialize-Annotations) for custom options.
