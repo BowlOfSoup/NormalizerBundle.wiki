@@ -15,4 +15,4 @@ You have to combine the Translate annotation with a Normalize annotation.
 The translation needs to be present in `Resources/translations/messages.en.xliff`.
 
 ### Annotation options
-See [Translation Annotations](https://github.com/BowlOfSoup/NormalizerBundle/wiki/Translation-Annotations) for custom options, like locale (language).
+See [Translate Annotations](https://github.com/BowlOfSoup/NormalizerBundle/wiki/Translate-Annotations) for custom options, like locale (language).
