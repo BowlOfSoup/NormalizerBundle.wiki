@@ -3,7 +3,7 @@ normalization and encoding normalized data.
 
 Serialization of an object is visualized on the right side of the above visual. 
 
-![visual_diagram](https://symfony.com/doc/current/_images/components/serializer/serializer_workflow.svg)
+![visual_diagram](https://symfony.com/doc/3.x/_images/serializer_workflow.png)
 
 _(Source: [Symfony Serializer](https://symfony.com/doc/current/components/serializer.html))_
 
