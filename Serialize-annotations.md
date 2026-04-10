@@ -1,9 +1,12 @@
+Note: Legacy docblock annotations are still supported. But since version 6 you should use PHP attributes.
+
 ### Group (context) support
 Use property 'group' to separate context. See how you can use this in the 'wrapper element' section below.
 
     /**
      * @Bos\Serialize(group={"group-name"})
      */
+    #[Bos\Serialize(group: ['group-name'])]
     class ClassToBeSerialized
     {
 
@@ -15,6 +18,8 @@ You can and should indicate a group (context), use property 'group' to separate 
      * @Bos\Serialize(wrapElement="SomeWrapperElement", group={"some_group"})
      * @Bos\Serialize(wrapElement="data", group={"other_group"})
      */
+    #[Bos\Serialize(wrapElement: 'SomeWrapperElement', group: ['some_group'])]
+    #[Bos\Serialize(wrapElement: 'data', group: ['other_group'])]
     class ClassToBeSerialized
     {
 
@@ -25,6 +30,7 @@ You can have the serializer sort all data by key. The normalized data (array) wi
 /**
  * @Bos\Serialize(sortProperties=true)
  */
+#[Bos\Serialize(sortProperties: true)]
 class ClassToBeSerialized
 {
 ```
