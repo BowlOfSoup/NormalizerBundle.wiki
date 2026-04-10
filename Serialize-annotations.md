@@ -1,4 +1,4 @@
-Note: Legacy docblock annotations are still supported. But since version 6 you should use PHP attributes.
+**Note**: Legacy docblock annotations are still supported. But since version 6 you should use PHP attributes.
 
 ### Group (context) support
 Use property 'group' to separate context. See how you can use this in the 'wrapper element' section below.
